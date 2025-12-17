@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Employee Dashboard</h1>
+    </header>
+    <main>
+        <section id="see-all">
+            <h2>See All Employees</h2>
+            <button id="load-employees">Load Employees</button>
+            <ul id="employee-list"></ul>
+        </section>
+
+        <section id="get-by-id">
+            <h2>Get Employee by ID</h2>
+            <input type="number" id="employee-id" placeholder="Enter Employee ID">
+            <button id="get-employee">Get Employee</button>
+            <div id="employee-details"></div>
+        </section>
+
+        <section id="add-employee">
+            <h2>Add New Employee</h2>
+            <form id="add-form">
+                <input type="text" id="add-firstName" placeholder="First Name" required>
+                <input type="text" id="add-lastName" placeholder="Last Name" required>
+                <input type="email" id="add-email" placeholder="Email" required>
+                <button type="submit">Add Employee</button>
+            </form>
+        </section>
+
+        <section id="update-employee">
+            <h2>Update Existing Employee</h2>
+            <form id="update-form">
+                <input type="number" id="update-id" placeholder="Employee ID" required>
+                <input type="text" id="update-firstName" placeholder="New First Name" required>
+                <input type="text" id="update-lastName" placeholder="New Last Name" required>
+                <input type="email" id="update-email" placeholder="New Email" required>
+                <button type="submit">Update Employee</button>
+            </form>
+        </section>
+
+        <section id="delete-employee">
+            <h2>Delete Employee</h2>
+            <input type="number" id="delete-id" placeholder="Employee ID">
+            <button id="delete-employee-btn">Delete Employee</button>
+        </section>
+    </main>
+    <script src="index.js"></script>
+</body>
+
+</html>
